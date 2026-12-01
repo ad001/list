@@ -109,7 +109,6 @@ payload:
 - DOMAIN,utoken.umeng.com
 - DOMAIN,ulogs.umengcloud.com
 - DOMAIN,api.wsq.umeng.com
-- DOMAIN,umengcloud.com
 - DOMAIN,cdn0.mobmore.com
 - DOMAIN,ex.mobmore.com
 - DOMAIN,feedback.whalecloud.com
