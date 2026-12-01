@@ -104,8 +104,6 @@ payload:
 - DOMAIN,woodpecker.uc.cn
 - DOMAIN,applog.uc.cn
 ##友盟
-- DOMAIN,umeng.co
-- DOMAIN,umeng.com
 - DOMAIN,alog.umeng.com
 - DOMAIN,ulogs.umeng.com
 - DOMAIN,utoken.umeng.com
@@ -1169,13 +1167,11 @@ payload:
 - DOMAIN,gs.getui.com
 - DOMAIN,hoisin.coocaa.com
 - DOMAIN,hoisin.coocaatv.com
-- DOMAIN,kaola.com
 - DOMAIN,livep.l.t002.ottcn.com
 - DOMAIN,log.skysrt.com
 - DOMAIN,mdp-at.geely.com
 - DOMAIN,member.coocaa.com
 - DOMAIN,mtrace.play.t002.ottcn.com
-- DOMAIN,ocsp.int-x3.letsencrypt.org
 - DOMAIN,p.tencentmind.com
 - DOMAIN,play.t002.ottcn.com
 - DOMAIN,adott.ottcn.com
@@ -1216,7 +1212,6 @@ payload:
 - DOMAIN,webapp.skysrt.com
 - DOMAIN,bak.bajintech.com
 - DOMAIN,iwd.skysrt.com
-- DOMAIN,ipv4only.arpa
 - DOMAIN,api.bajintech.com
 - DOMAIN,wifimodule.doubimeizhi.com
 - DOMAIN,msy59wz.mqtt.iot.gz.baidubce.com
@@ -1322,7 +1317,6 @@ payload:
 - DOMAIN,conversion.pro.cn
 - DOMAIN,dsp.pro.cn
 - DOMAIN,mediapro.pro.cn
-- DOMAIN,pro.cn
 - DOMAIN,ssp.pro.cn
 - DOMAIN,www.pro.cn
 ##广告推送
@@ -1916,10 +1910,3 @@ payload:
 - DOMAIN,iwewiets.com
 ##自定义杂项
 - DOMAIN,oneseeker.top
-##黑名单IP
-- IP-CIDR,49.71.37.101/32
-- IP-CIDR,117.71.105.23/32
-- IP-CIDR,218.94.207.205/32
-- IP-CIDR,117.92.229.188/32
-- IP-CIDR,101.36.166.16/32
-- IP-CIDR,180.96.2.114/32
