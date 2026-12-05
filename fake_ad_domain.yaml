@@ -772,10 +772,15 @@ payload:
 - DOMAIN,imgadpai.thepaper.cn
 ##今日头条
 - DOMAIN,ad.toutiao.com
+- DOMAIN,ads.toutiao.com
 - DOMAIN,dm.toutiao.com
 - DOMAIN,dm-hl.toutiao.com
-- DOMAIN,xlog.snssdk.com
+- DOMAIN,applog.snssdk.com
 - DOMAIN,analytics.snssdk.com
+- DOMAIN,mon.snssdk.com
+- DOMAIN,log.snssdk.com
+- DOMAIN,ulog.snssdk.com
+- DOMAIN,xlog.snssdk.com
 - DOMAIN,temai.snssdk.com
 - DOMAIN,pangolin.snssdk.com
 - DOMAIN,vas-hl-x.snssdk.com
@@ -783,6 +788,8 @@ payload:
 - DOMAIN,tnc3-alisc2.snssdk.com
 - DOMAIN,tnc3-bjlgy.snssdk.com
 - DOMAIN,dm.bytedance.com
+- DOMAIN,analytics.bytedance.com
+- DOMAIN,hotfix.bytedance.com
 - DOMAIN,dm.pstatp.com
 - DOMAIN,pb3.pstatp.com
 - DOMAIN,k2-ml.gslb.ksyuncdn.com
