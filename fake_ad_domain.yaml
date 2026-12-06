@@ -115,7 +115,6 @@ payload:
 - DOMAIN,cdn.puata.info
 - DOMAIN,ex.puata.info
 - DOMAIN,log.umsns.com
-- DOMAIN,www.uyunad.com
 - DOMAIN,jx.lyhanda.com
 ##豌豆荚
 - DOMAIN,push.wandoujia.com
@@ -142,7 +141,6 @@ payload:
 - DOMAIN,mobads.baidu.com
 - DOMAIN,mobads-logs.e.shifen.com
 - DOMAIN,mobads.e.shifen.com
-- DOMAIN,www.a.shifen.com
 - DOMAIN,nsclick.baidu.com
 - DOMAIN,nsclickvideo.baidu.com
 - DOMAIN,pc.videoclick.baidu.com
@@ -243,7 +241,7 @@ payload:
 ##必应广告
 - DOMAIN,telemetry.appex.bing.net
 - DOMAIN,bingads.microsoft.com
-- DOMAIN,www.bingads.microsoft.com
+- DOMAIN,bingads.microsoft.com
 ##腾讯QQ
 - DOMAIN,log.tbs.qq.com
 - DOMAIN,dp3.qq.com
@@ -396,7 +394,6 @@ payload:
 - DOMAIN,minipage.2345.com
 - DOMAIN,update.minipage.2345.com
 - DOMAIN,conf.xiniuz.com
-- DOMAIN,www.xiniuz.com
 - DOMAIN,2345api.dftoutiao.com
 - DOMAIN,2345apicode.dftoutiao.com
 - DOMAIN,actlog.dftoutiao.com
@@ -426,7 +423,6 @@ payload:
 - DOMAIN,jdb.jiudingcapital.cn
 - DOMAIN,jdb.jiudingcapital.com
 - DOMAIN,hd.jiedaibao.com
-- DOMAIN,www.jiedaibao.com
 ##阿里云OS
 - DOMAIN,osfota.cdn.aliyun.com
 - DOMAIN,osupdateservice.yunos.com
@@ -1197,7 +1193,6 @@ payload:
 - DOMAIN,rpc-tc.skysrt.com
 - DOMAIN,rpt-gdt.play.t002.ottcn.com
 - DOMAIN,s.jpush.cn
-- DOMAIN,www.jpush.cn
 - DOMAIN,sdk1xyajs.data.p2cdn.com
 - DOMAIN,sis.jpush.io
 - DOMAIN,sky.tvos.skysrt.com
@@ -1254,7 +1249,6 @@ payload:
 - DOMAIN,images.ad7.com
 - DOMAIN,js.ad7.com
 - DOMAIN,trace.ad7.com
-- DOMAIN,www.ad7.com
 - DOMAIN,adbana.com
 - DOMAIN,api.adbana.com
 - DOMAIN,apistat.adbana.com
@@ -1267,7 +1261,6 @@ payload:
 - DOMAIN,mgr.aduu.cn
 - DOMAIN,res.aduu.cn
 - DOMAIN,appuu.cn
-- DOMAIN,www.appuu.cn
 - DOMAIN,cm.reachmax.cn
 - DOMAIN,m.reachmax.cn
 - DOMAIN,v2.reachmax.cn
@@ -1282,7 +1275,6 @@ payload:
 - DOMAIN,talk.nz.igexin.com
 - DOMAIN,adirects.com
 - DOMAIN,stat.adirects.com
-- DOMAIN,www.admarket.mobi
 - DOMAIN,58749.admaster.com.cn
 - DOMAIN,79t2.admaster.com.cn
 - DOMAIN,8b4pea.c.admaster.com.cn
@@ -1313,7 +1305,6 @@ payload:
 - DOMAIN,vqq.admaster.com.cn
 - DOMAIN,vsohu.admaster.com.cn
 - DOMAIN,wisemedia.cm.admaster.com.cn
-- DOMAIN,www.admaster.com.cn
 - DOMAIN,xunlei.adx.admaster.com.cn
 - DOMAIN,conversion.adpro.cn
 - DOMAIN,m.adpro.cn
@@ -1324,16 +1315,13 @@ payload:
 - DOMAIN,dsp.pro.cn
 - DOMAIN,mediapro.pro.cn
 - DOMAIN,ssp.pro.cn
-- DOMAIN,www.pro.cn
 ##广告推送
 - DOMAIN,tanx.com
 - DOMAIN,dmp.adpush.cn
 - DOMAIN,img.adpush.cn
 - DOMAIN,ssp.adpush.cn
 - DOMAIN,zc.adpush.cn
-- DOMAIN,www.adpush.cn
 - DOMAIN,config.adsage.cn
-- DOMAIN,www.adsage.cn
 - DOMAIN,config.adsage.com
 - DOMAIN,download.adsage.com
 - DOMAIN,entry.adsage.com
@@ -1342,7 +1330,6 @@ payload:
 - DOMAIN,trc.adsage.com
 - DOMAIN,zt.adsage.com
 - DOMAIN,config.mobisage.cn
-- DOMAIN,www.minesage.com
 - DOMAIN,0127.adsame.com
 - DOMAIN,114study.adsame.com
 - DOMAIN,adsame.com
@@ -1398,10 +1385,8 @@ payload:
 - DOMAIN,xcar.adsame.com
 - DOMAIN,xinhuanet.adsame.com
 - DOMAIN,yaolan.adsame.com
-- DOMAIN,www.adsame.com
 - DOMAIN,chance.adsensor.org
 - DOMAIN,juxiao.adsmogo.net
-- DOMAIN,www.adsmogo.net
 - DOMAIN,adsmogo.com
 - DOMAIN,click1forhz.adsmogo.com
 - DOMAIN,click2forhz.adsmogo.com
@@ -1413,7 +1398,6 @@ payload:
 - DOMAIN,report.adview.cn
 - DOMAIN,rtb.adview.cn
 - DOMAIN,test2014.adview.cn
-- DOMAIN,www.adview.cn
 - DOMAIN,a-ad.adwo.com
 - DOMAIN,ad-bg.adwo.com
 - DOMAIN,ad-count.adwo.com
@@ -1429,7 +1413,6 @@ payload:
 - DOMAIN,sdu.adwo.com
 - DOMAIN,static.adwo.com
 - DOMAIN,track.adwo.com
-- DOMAIN,www.adwo.com
 - DOMAIN,ft.moad.cn
 - DOMAIN,pic.moad.cn
 - DOMAIN,wap.moad.cn
@@ -1460,7 +1443,6 @@ payload:
 - DOMAIN,down.winads.cn
 - DOMAIN,jf.winads.cn
 - DOMAIN,winads.cn
-- DOMAIN,www.winads.cn
 - DOMAIN,adt.xdrig.com
 - DOMAIN,app.xdrig.com
 - DOMAIN,av1.xdrig.com
@@ -1480,12 +1462,10 @@ payload:
 - DOMAIN,l.gm.mob.com
 - DOMAIN,ad.hot-mob.com
 - DOMAIN,m.hot-mob.com
-- DOMAIN,www.hot-mob.com
 - DOMAIN,apps.mobilityware.com
 - DOMAIN,ads.mobilityware.com
 - DOMAIN,ads.mopub.com
 - DOMAIN,analytics.mopub.com
-- DOMAIN,www.mopub.com
 - DOMAIN,ads.mp.mydas.mobi
 - DOMAIN,ads.mydas.mobi
 - DOMAIN,roas.tcsdzz.com
@@ -1554,7 +1534,6 @@ payload:
 - DOMAIN,yktd.cm.cn.miaozhen.com
 - DOMAIN,yktd.m.cn.miaozhen.com
 - DOMAIN,youku-dtv.m.cn.miaozhen.com
-- DOMAIN,www.millwardbrownacsr.com
 ##讯飞
 - DOMAIN,iflyad.bj.openstorage.cn
 - DOMAIN,ads.voiceads.cn
@@ -1563,7 +1542,6 @@ payload:
 - DOMAIN,m.panda.voiceads.cn
 - DOMAIN,rtb.voiceads.cn
 - DOMAIN,ws.voiceads.cn
-- DOMAIN,www.voiceads.cn
 ##易查
 - DOMAIN,adsmart.yicha.cn
 - DOMAIN,tongji.yicha.cn
@@ -1609,7 +1587,6 @@ payload:
 - DOMAIN,data.flurry.com
 - DOMAIN,flurry.com
 - DOMAIN,proton.flurry.com
-- DOMAIN,www.flurry.com
 - DOMAIN,flurry.cachefly.net
 ##Ph广告
 - DOMAIN,ads.traffichunt.com
@@ -1813,13 +1790,11 @@ payload:
 - DOMAIN,adapi.app.qnread.com
 - DOMAIN,sspservice.ad-survey.com
 - DOMAIN,tracking.ad-survey.com
-- DOMAIN,www.ad-survey.com
 - DOMAIN,ads.ad4game.com
 - DOMAIN,cdn.ad4game.com
 - DOMAIN,ads20.adcolony.com
 - DOMAIN,androidads20staging.adcolony.com
 - DOMAIN,androidads23.adcolony.com
-- DOMAIN,www.adcolony.com
 - DOMAIN,ads.admarvel.com
 - DOMAIN,admedia.com
 - DOMAIN,b.admedia.com
