@@ -1,4 +1,4 @@
-#private
+# Private & Local
 +.internal
 +.localdomain
 +.example
@@ -7,35 +7,40 @@
 +.test
 +.local
 +.lan
++.home.arpa
 +.router.ctc
 +.my.router
-+.home.arpa
 +.zte.home
 +.tplinkwifi.net
 +.tendawifi.com
-+.plex.direct
 +.hiwifi.com
 +.phicomm.me
 +.peiluyou.com
-+.ts.net
 +.leike.cc
-+.127.in-addr.arpa
++.plex.direct
++.ts.net
+
+# Reverse DNS (IPv4 Private & Reserved)
 +.10.in-addr.arpa
-+.82.100.in-addr.arpa
-+.93.100.in-addr.arpa
-+.29.172.in-addr.arpa
-+.30.172.in-addr.arpa
-+.31.172.in-addr.arpa
-+.16.172.in-addr.arpa
-+.17.172.in-addr.arpa
-+.27.172.in-addr.arpa
++.127.in-addr.arpa
 +.168.192.in-addr.arpa
 +.254.169.in-addr.arpa
++.16.172.in-addr.arpa
++.17.172.in-addr.arpa
 +.18.172.in-addr.arpa
 +.19.172.in-addr.arpa
 +.20.172.in-addr.arpa
 +.21.172.in-addr.arpa
 +.22.172.in-addr.arpa
++.23.172.in-addr.arpa
++.24.172.in-addr.arpa
++.25.172.in-addr.arpa
++.26.172.in-addr.arpa
++.27.172.in-addr.arpa
++.28.172.in-addr.arpa
++.29.172.in-addr.arpa
++.30.172.in-addr.arpa
++.31.172.in-addr.arpa
 +.64.100.in-addr.arpa
 +.65.100.in-addr.arpa
 +.66.100.in-addr.arpa
@@ -54,7 +59,7 @@
 +.79.100.in-addr.arpa
 +.80.100.in-addr.arpa
 +.81.100.in-addr.arpa
-+.26.172.in-addr.arpa
++.82.100.in-addr.arpa
 +.83.100.in-addr.arpa
 +.84.100.in-addr.arpa
 +.85.100.in-addr.arpa
@@ -65,7 +70,7 @@
 +.90.100.in-addr.arpa
 +.91.100.in-addr.arpa
 +.92.100.in-addr.arpa
-+.28.172.in-addr.arpa
++.93.100.in-addr.arpa
 +.94.100.in-addr.arpa
 +.95.100.in-addr.arpa
 +.96.100.in-addr.arpa
@@ -100,27 +105,26 @@
 +.125.100.in-addr.arpa
 +.126.100.in-addr.arpa
 +.127.100.in-addr.arpa
-+.25.172.in-addr.arpa
-+.24.172.in-addr.arpa
-+.23.172.in-addr.arpa
-+.113.0.203.in-addr.arpa
-+.100.51.198.in-addr.arpa
 +.2.0.192.in-addr.arpa
++.100.51.198.in-addr.arpa
++.113.0.203.in-addr.arpa
 +.255.255.255.255.in-addr.arpa
-+.b.e.f.ip6.arpa
-+.a.e.f.ip6.arpa
-+.9.e.f.ip6.arpa
+
+# Reverse DNS (IPv6 Private & Reserved)
 +.8.e.f.ip6.arpa
++.9.e.f.ip6.arpa
++.a.e.f.ip6.arpa
++.b.e.f.ip6.arpa
 +.d.f.ip6.arpa
 +.8.b.d.0.1.0.0.2.ip6.arpa
 +.1.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.ip6.arpa
 
-#ddns & DoH
+# DDNS & DoH
 +.doh.pub
 +.dot.pub
 +.dns.alidns.com
-dns.google
-cloudflare-dns.com
++.dns.google
++.cloudflare-dns.com
 +.ipw.cn
 +.speed.neu6.edu.cn
 +.666666.host
@@ -129,7 +133,7 @@ cloudflare-dns.com
 +.ddnspod.com
 +.dynv6.net
 
-#github
+# GitHub Mirror & Proxy
 +.ghfast.top
 +.cxkpro.top
 +.zwy.one
@@ -138,77 +142,99 @@ cloudflare-dns.com
 +.gh-proxy.com
 +.kkgithub.com
 
-#Google
+# Google
 +.lens.l.google.com
 +.na.b.g-tun.com
 +.googleapis.cn
 +.xn--ngstr-lra8j.com
 +.clientservices.googleapis.com
 
-#STUN & Mesh VPN
-stun.*
-+.stun.*.*
-+.stun.*.*.*
+# STUN & Mesh VPN
 +.tailscale.com
 +.zerotier.com
++.stun.l.google.com
++.stun1.l.google.com
++.stun2.l.google.com
++.stun3.l.google.com
++.stun4.l.google.com
++.stun.apple.com
++.stun.cloudflare.com
++.global.stun.twilio.com
++.stun.services.mozilla.com
++.stun.qq.com
++.stun.miwifi.com
++.stun.syncthing.net
++.stun.nextcloud.com
++.stun.voip.blackberry.com
++.stun.freeswitch.org
++.stun.ekiga.net
++.stun.ideasip.com
++.stun.schlund.de
++.stun.sipgate.net
++.stun.stunprotocol.org
++.stun.voiparound.com
++.stun.voipbuster.com
++.stun.voipstunt.com
++.stun.xten.com
 
-#放行NTP服务
-time.apple.com
-time.asia.apple.com
-time.euro.apple.com
-time.aws.com
-time.cloudflare.com
-time.facebook.com
-time1.facebook.com
-time2.facebook.com
-time3.facebook.com
-time4.facebook.com
-time5.facebook.com
-time.google.com
-time1.google.com
-time2.google.com
-time3.google.com
-time4.google.com
-ntp.ubuntu.com
-time.windows.com
-ut1-wwv.nist.gov
-ntp-b.nist.gov
-ntp-d.nist.gov
-ntp-wwv.nist.gov
-time.nist.gov
-time-a-g.nist.gov
-time-b-g.nist.gov
-time-c-g.nist.gov
-time-d-g.nist.gov
-time-e-g.nist.gov
-time-a-b.nist.gov
-time-b-b.nist.gov
-time-c-b.nist.gov
-time-d-b.nist.gov
-time-e-b.nist.gov
-time-a-wwv.nist.gov
-time-b-wwv.nist.gov
-time-c-wwv.nist.gov
-time-d-wwv.nist.gov
-time-e-wwv.nist.gov
-ntp-c.colorado.edu
-ut1-time.colorado.edu
-utcnist.colorado.edu
-utcnist2.colorado.edu
-utcnist3.colorado.edu
-ntp0.ntp-servers.net
-ntp1.ntp-servers.net
-ntp2.ntp-servers.net
-ntp3.ntp-servers.net
-ntp4.ntp-servers.net
-ntp5.ntp-servers.net
-ntp6.ntp-servers.net
-ntp7.ntp-servers.net
-ntp.time.nl
-ntp1.time.nl
-ntp2.time.nl
-ntppool1.time.nl
-ntppool2.time.nl
+# NTP Services
++.time.apple.com
++.time.asia.apple.com
++.time.euro.apple.com
++.time.aws.com
++.time.amazonaws.cn
++.time.cloudflare.com
++.time.facebook.com
++.time1.facebook.com
++.time2.facebook.com
++.time3.facebook.com
++.time4.facebook.com
++.time5.facebook.com
++.time.google.com
++.time1.google.com
++.time2.google.com
++.time3.google.com
++.time4.google.com
++.ntp.ubuntu.com
++.time.windows.com
++.time.nist.gov
++.ut1-wwv.nist.gov
++.ntp-b.nist.gov
++.ntp-d.nist.gov
++.ntp-wwv.nist.gov
++.time-a-g.nist.gov
++.time-b-g.nist.gov
++.time-c-g.nist.gov
++.time-d-g.nist.gov
++.time-e-g.nist.gov
++.time-a-b.nist.gov
++.time-b-b.nist.gov
++.time-c-b.nist.gov
++.time-d-b.nist.gov
++.time-e-b.nist.gov
++.time-a-wwv.nist.gov
++.time-b-wwv.nist.gov
++.time-c-wwv.nist.gov
++.time-d-wwv.nist.gov
++.time-e-wwv.nist.gov
++.ntp-c.colorado.edu
++.ut1-time.colorado.edu
++.utcnist.colorado.edu
++.utcnist2.colorado.edu
++.utcnist3.colorado.edu
++.ntp0.ntp-servers.net
++.ntp1.ntp-servers.net
++.ntp2.ntp-servers.net
++.ntp3.ntp-servers.net
++.ntp4.ntp-servers.net
++.ntp5.ntp-servers.net
++.ntp6.ntp-servers.net
++.ntp7.ntp-servers.net
++.ntp.time.nl
++.ntp1.time.nl
++.ntp2.time.nl
++.ntppool1.time.nl
++.ntppool2.time.nl
 +.ntp.se
 +.clock.isc.org
 +.ntp.fiord.ru
@@ -219,78 +245,76 @@ ntppool2.time.nl
 +.pool.ntp.org
 +.time.nrc.ca
 +.ntp.nict.jp
-+.ntp2.wakwak.com
 +.ntp1.wakwak.com
++.ntp2.wakwak.com
 +.ntp.tut.ac.jp
++.ntp.ring.gr.jp
 +.ntp0.ring.gr.jp
-+.ntp1.tohoku.ac.jp
-+.ntp.tohoku.ac.jp
-+.ats1.e-timing.ne.jp
 +.ntp1.ring.gr.jp
 +.ntp2.ring.gr.jp
++.ntp.t.ring.gr.jp
++.ntp.dnsbalance.ring.gr.jp
++.ntp.tohoku.ac.jp
++.ntp1.tohoku.ac.jp
 +.ntp2.tohoku.ac.jp
++.ats1.e-timing.ne.jp
++.ntp-tk01.ocn.ad.jp
 +.ntp-tk02.ocn.ad.jp
 +.ntp-os01.ocn.ad.jp
 +.ntp1.plala.or.jp
 +.ntp2.plala.or.jp
-+.ntp.ring.gr.jp
-+.ntp-tk01.ocn.ad.jp
-+.ntp3.v6.mfeed.ad.jp
 +.s2csntp.miz.nao.ac.jp
-+.ntp.t.ring.gr.jp
-+.ntp.dnsbalance.ring.gr.jp
 +.ntp.nc.u-tokyo.ac.jp
-+.ntp2.v6.mfeed.ad.jp
-+.ntp1.v6.mfeed.ad.jp
-+.ntp3.jst.mfeed.ad.jp
-+.ntp2.jst.mfeed.ad.jp
-+.ntp1.jst.mfeed.ad.jp
 +.ntp.jst.mfeed.ad.jp
-ntp.aliyun.com
-ntp1.aliyun.com
-ntp2.aliyun.com
-ntp3.aliyun.com
-ntp4.aliyun.com
-ntp5.aliyun.com
-ntp6.aliyun.com
-ntp7.aliyun.com
-time.amazonaws.cn
-time.izatcloud.net
-time.xtracloud.net
-izattime.qcomgeo2.com
-xtratime.qcomgeo2.com
-time1.cloud.tencent.com
-ntp.tencent.com
-ntp1.tencent.com
-ntp2.tencent.com
-ntp3.tencent.com
-ntp4.tencent.com
-ntp5.tencent.com
-+.cn.pool.ntp.org
++.ntp1.jst.mfeed.ad.jp
++.ntp2.jst.mfeed.ad.jp
++.ntp3.jst.mfeed.ad.jp
++.ntp1.v6.mfeed.ad.jp
++.ntp2.v6.mfeed.ad.jp
++.ntp3.v6.mfeed.ad.jp
++.ntp.aliyun.com
++.ntp1.aliyun.com
++.ntp2.aliyun.com
++.ntp3.aliyun.com
++.ntp4.aliyun.com
++.ntp5.aliyun.com
++.ntp6.aliyun.com
++.ntp7.aliyun.com
++.time.izatcloud.net
++.time.xtracloud.net
++.izattime.qcomgeo2.com
++.xtratime.qcomgeo2.com
++.time1.cloud.tencent.com
++.ntp.tencent.com
++.ntp1.tencent.com
++.ntp2.tencent.com
++.ntp3.tencent.com
++.ntp4.tencent.com
++.ntp5.tencent.com
 +.ntp.neu.edu.cn
 +.ntp.ntsc.ac.cn
 +.ntp.org.cn
 
-#放行网易云音乐
+# NetEase Cloud Music
 +.music.163.com
 +.126.net
 
-#百度音乐
+# Baidu Music
 +.musicapi.taihe.com
 +.music.taihe.com
 
-#酷狗音乐
+# Kugou Music
 +.songsearch.kugou.com
 +.trackercdn.kugou.com
 
-#酷我音乐
+# Kuwo Music
 +.kuwo.cn
 
-#JOOX音乐
+# JOOX Music
 +.api-jooxtt.sanook.com
 +.joox.com
 
-#QQ音乐
+# QQ Music
 +.y.qq.com
 +.streamoc.music.tc.qq.com
 +.mobileoc.music.tc.qq.com
@@ -299,59 +323,62 @@ ntp5.tencent.com
 +.aqqmusic.tc.qq.com
 +.amobile.music.tc.qq.com
 
-#虾米音乐
+# Xiami Music
 +.xiami.com
 
-#咪咕音乐
+# Migu Music
 +.music.migu.cn
 
-#win10本地连接检测
+# Windows Connectivity Check
 +.msftconnecttest.com
 +.msftncsi.com
 
-#QQ登录
+# QQ Login
 +.localhost.ptlogin2.qq.com
 +.localhost.sec.qq.com
 
-#微信登录
+# WeChat Login
 +.weixin.qq.com
 +.kk-rays.com
 
-#Game
-#Steam
+# Steam
 +.steamcontent.com
 
-#Nintendo Switch
+# Nintendo Switch
 +.srv.nintendo.net
-+.n.n.srv.nintendo.net
 +.cdn.nintendo.net
 
-#Microsoft Xbox
-+.microsoft.com
-+.xboxlive.com
-+.xbox.*.microsoft.com
+# Xbox (Multiplayer, NAT & Game Download CDN)
 xnotify.xboxlive.com
++.msg.xboxlive.com
++.titlestorage.xboxlive.com
++.assets1.xboxlive.com
++.assets2.xboxlive.com
++.dlassets.xboxlive.com
++.dlassets2.xboxlive.com
++.xvcf1.xboxlive.com
++.xvcf2.xboxlive.com
++.xbox.ipv6.microsoft.com
++.teredo.ipv6.microsoft.com
 
-#Wotgame
-+.battle.net
+# Wargaming & Battle.net (CN)
 +.battlenet.com.cn
 +.wotgame.cn
 +.wggames.cn
 +.wowsgame.cn
-+.wargaming.net
 
-#Golang
+# Golang
 +.proxy.golang.org
 
-#Linksys Router
-heartbeat.belkin.com
+# Linksys Router
++.heartbeat.belkin.com
 +.linksys.com
 +.linksyssmartwifi.com
 
-#ASUS Router
+# ASUS Router
 +.router.asus.com
 
-#Apple Software Update Service
+# Apple Software Update Service
 +.push.apple.com
 +.mesu.apple.com
 +.swscan.apple.com
@@ -361,56 +388,50 @@ heartbeat.belkin.com
 +.swdist.apple.com
 +.captive.apple.com
 
-#FinalFantasy XIV Worldwide Server & CN Server
-+.square-enix.com
-+.finalfantasyxiv.com
-+.ffxiv.com
+# Final Fantasy XIV (CN)
 +.ff14.sdo.com
 +.ff.dorado.sdo.com
 
-#Bilibili
+# Bilibili
 +.mcdn.bilivideo.cn
 
-#shark007 Codecs
+# Shark007 Codecs
 +.shark007.net
 
-#招商银行
+# China Merchants Bank
 +.cmbchina.com
 +.cmbimg.com
 
-#AdGuard
+# AdGuard
 +.adguardteam.github.io
 +.adrules.top
 +.anti-ad.net
 +.local.adguard.org
 +.static.adtidy.org
 
-#迅雷
+# Thunder / Xunlei
 +.sandai.net
 +.n0808.com
 
-#T-mobile and Ultra Mobile wifi calling
+# Wi-Fi Calling (T-Mobile / Ultra Mobile)
 +.3gppnetwork.org
 
-#UU Plugin
+# NetEase UU Plugin
 +.uu.163.com
 +.res.netease.com
 
-#Wifi Calling
-+.pub.3gppnetwork.org
-
-#向日葵远程控制
+# Oray Sunlogin
 +.oray.com
 +.orayimg.com
 
-#LOL语音
+# LOL Voice
 +.gcloudcs.com
 +.gcloudsdk.com
 
-#mikrotik
+# MikroTik
 +.mikrotik.com
 
-#connectivitycheck
+# Connectivity Check
 +.ping.archlinux.org
 +.redirect.archlinux.org
 +.connectivitycheck.platform.hihonorcloud.com
@@ -427,7 +448,7 @@ heartbeat.belkin.com
 +.ipv6check-udp.steamserver.net
 +.test.steampowered.com
 
-#Special
+# Special
 +.vsean.net
 +.dllkids.xyz
 +.linkease.com
