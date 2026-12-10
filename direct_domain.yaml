@@ -2,49 +2,63 @@ payload:
   # ==========================================
   # 国内 AI 智能体与大模型平台直连补充规则
   # ==========================================
+
   # LightVela (腾讯云轻量应用服务器团队)
-  - DOMAIN-SUFFIX,lightvela.com
-  - DOMAIN-SUFFIX,lightvela.ai
+  - '+.lightvela.com'
+  - '+.lightvela.ai'
+
   # MiniMax / 海螺 AI
-  - DOMAIN-SUFFIX,minimaxi.com
-  - DOMAIN-SUFFIX,hailuoai.com
+  - '+.minimaxi.com'
+  - '+.hailuoai.com'
+
   # 字节跳动 (豆包 / 扣子国内版 / 火山方舟)
-  - DOMAIN-SUFFIX,doubao.com
-  - DOMAIN-SUFFIX,coze.cn
-  - DOMAIN-SUFFIX,volces.com
-  - DOMAIN-SUFFIX,volcengine.com
-  - DOMAIN-SUFFIX,byteimg.com
+  - '+.doubao.com'
+  - '+.coze.cn'
+  - '+.volces.com'
+  - '+.volcengine.com'
+  - '+.byteimg.com'
+
   # 腾讯 (混元 / 元器 / 元宝 / 腾讯云资源)
-  - DOMAIN-SUFFIX,hunyuan.tencent.com
-  - DOMAIN-SUFFIX,yuanqi.tencent.com
-  - DOMAIN-SUFFIX,yuanbao.tencent.com
-  - DOMAIN-SUFFIX,myqcloud.com
+  - '+.hunyuan.tencent.com'
+  - '+.yuanqi.tencent.com'
+  - '+.yuanbao.tencent.com'
+  - '+.myqcloud.com'
+
   # 百度 (文心一言 / 智能体平台 / 千帆大模型)
-  - DOMAIN-SUFFIX,yiyan.baidu.com
-  - DOMAIN-SUFFIX,agents.baidu.com
-  - DOMAIN-SUFFIX,baidubce.com
+  - '+.yiyan.baidu.com'
+  - '+.agents.baidu.com'
+  - '+.baidubce.com'
+
   # 阿里 (通义 / 魔搭 / 百炼 / 阿里云资源)
-  - DOMAIN-SUFFIX,tongyi.aliyun.com
-  - DOMAIN-SUFFIX,modelscope.cn
-  - DOMAIN-SUFFIX,bailian.console.aliyun.com
-  - DOMAIN-SUFFIX,aliyuncs.com
+  - '+.tongyi.aliyun.com'
+  - '+.modelscope.cn'
+  - '+.bailian.console.aliyun.com'
+  - '+.aliyuncs.com'
+
   # DeepSeek (深度求索)
-  - DOMAIN-SUFFIX,deepseek.com
+  - '+.deepseek.com'
+
   # 月之暗面 (Kimi)
-  - DOMAIN-SUFFIX,moonshot.cn
+  - '+.moonshot.cn'
+
   # 智谱 AI (智谱清言)
-  - DOMAIN-SUFFIX,chatglm.cn
-  - DOMAIN-SUFFIX,bigmodel.cn
+  - '+.chatglm.cn'
+  - '+.bigmodel.cn'
+
   # 讯飞星火
-  - DOMAIN-SUFFIX,xfyun.cn
+  - '+.xfyun.cn'
+
   # 阶跃星辰 (跃问)
-  - DOMAIN-SUFFIX,yuewen.cn
-  - DOMAIN-SUFFIX,stepfun.com
+  - '+.yuewen.cn'
+  - '+.stepfun.com'
+
   # 零一万物
-  - DOMAIN-SUFFIX,01.ai
-  - DOMAIN-SUFFIX,lingyiwanwu.com
+  - '+.01.ai'
+  - '+.lingyiwanwu.com'
+
   # 百川智能
-  - DOMAIN-SUFFIX,baichuan-ai.com
+  - '+.baichuan-ai.com'
+
   # 硅基流动 (模型聚合平台)
-  - DOMAIN-SUFFIX,siliconflow.cn
-  - DOMAIN-SUFFIX,siliconflow.com
+  - '+.siliconflow.cn'
+  - '+.siliconflow.com'
